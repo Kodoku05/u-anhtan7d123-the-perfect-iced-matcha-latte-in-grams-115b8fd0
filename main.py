@@ -1,7 +1,7 @@
 import os
 
 # The Perfect Iced Matcha Latte in Grams (gate: 1-500 characters).
-# Ratio notes: 4g matcha whisked in 50g water at 75C is strong enough to
+# Ratio notes: 4g matcha whisked in 50g water at 75°C is strong enough to
 # survive 170g milk + 100g ice; 10g honey balances without masking.
 RECIPE = """Iced Matcha Latte (1 glass)
 4g ceremonial matcha, 50g water at 75°C, 10g honey, 170g cold milk, 100g ice.
